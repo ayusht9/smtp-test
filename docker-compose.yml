@@ -1,0 +1,12 @@
+version: '3'
+services:
+  smtp4dev:
+    image: rnwood/smtp4dev:v3
+    restart: always
+    ports:
+      # Web interface for viewing emails
+      - "5000:80"
+      # SMTP port for receiving emails
+      - "2525:25"
+      # IMAP port (optional)
+      - "143:143"
